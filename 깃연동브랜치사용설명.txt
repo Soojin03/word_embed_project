@@ -1,0 +1,25 @@
+# 깃허브와 파이참 프로젝트 연결 (마스터)
+
+1. 깃허브에 저장소(repository) 만들기, url 복사
+
+2. 파이참 실행 > 새 프로젝트 만들기 (repository 이름과 프로젝트 명 일치시키기)
+3. 깃허브 저장소와 파이참 프로젝트 연결
+..> git remote add origin https://github.com/**사용자계정**/**프로젝트명.git**
+..> git remote add origin https://github.com/Soojin03/word_embed_project.git
+
+4. 연결 확인
+..> git remote -v
+
+5. 마스터가 프로젝트 구조에 대한 설정과 패키지 지정 등에 대한 파일 작업 진행
+# .gitignore 파일 작성 (git에 push되면 안되는 파일 설정)
+# requirements.txt 작성
+# README.md 작성
+# 기본 앱 구조에 필요한 패키지 폴더, py 파일들 작성
+
+6. 프로젝트 최초 커밋(마스터)
+브랜치 확인: ..>git branch
+처음 연결 시 *master -> main브랜치 변경 필요
+..>git branch -M main
+
+7. main push
+..> git push -u origin main
